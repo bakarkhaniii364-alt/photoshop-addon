@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <h2>Invert with Noise</h2>
+
+    <!-- Section 1: Initial Convert Controls -->
+    <div class="panel-section">
+        <div class="section-title">Conversion Settings</div>
+        <sp-slider id="copy-count" min="1" max="10" value="3" show-value="true">
+            <sp-label slot="label">Number of Copies</sp-label>
+        </sp-slider>
+        
+        <sp-button id="btn-convert" variant="cta">Convert Image</sp-button>
+    </div>
+
+    <!-- Status Messages -->
+    <div id="status-message"></div>
+
+    <!-- Section 2: Management Controls (Active after Conversion) -->
+    <div class="management-area" id="mgmt-area">
+        <div class="panel-section">
+            <div class="section-title">Non-Destructive Adjustments</div>
+            
+            <p class="info-text">You can change the color range selection or the number of effect copies at any time below.</p>
+            
+            <sp-button id="btn-adjust-range" variant="primary" style="margin-bottom: 12px;">
+                Adjust Color Range Selection...
+            </sp-button>
+            
+            <div class="divider" style="margin: 8px 0;"></div>
+            
+            <sp-slider id="update-copy-count" min="1" max="10" value="3" show-value="true">
+                <sp-label slot="label">New Copy Count</sp-label>
+            </sp-slider>
+            
+            <sp-button id="btn-update-copies" variant="secondary">
+                Update Copy Count
+            </sp-button>
+        </div>
+
+        <div class="panel-section">
+            <div class="section-title">Noise Adjustment</div>
+            
+            <sp-slider id="noise-amount" min="1" max="50" value="5" show-value="true">
+                <sp-label slot="label">Noise Amount (%)</sp-label>
+            </sp-slider>
+            
+            <div class="control-row">
+                <sp-label>Distribution</sp-label>
+                <sp-picker id="noise-distribution">
+                    <sp-menu>
+                        <sp-menu-item value="uniform" selected>Uniform</sp-menu-item>
+                        <sp-menu-item value="gaussian">Gaussian</sp-menu-item>
+                    </sp-menu>
+                </sp-picker>
+            </div>
+            
+            <sp-checkbox id="noise-mono" checked>Monochromatic</sp-checkbox>
+            
+            <sp-button id="btn-update-noise" variant="secondary">
+                Update Noise Settings
+            </sp-button>
+        </div>
+
+        <div class="panel-section">
+            <div class="section-title">Direct Layer Adjustments</div>
+            <p class="info-text">
+                • <strong>Gradient Map:</strong> Double-click the "Master Gradient Map" thumbnail in your Layers panel to change gradients and colors.<br/>
+                • <strong>Smart Noise:</strong> Double-click "Add Noise" under the "Noise Layer" Smart Object in your Layers panel for precise filter adjustments.
+            </p>
+        </div>
+    </div>
+
+    <!-- Core Script -->
+    <script src="index.js"></script>
+</body>
+</html>

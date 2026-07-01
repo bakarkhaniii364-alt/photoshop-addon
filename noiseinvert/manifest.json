@@ -1,0 +1,21 @@
+{
+  "id": "com.custom.invertwithnoise",
+  "name": "Invert with Noise",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": {
+    "app": "PS",
+    "minVersion": "22.0.0"
+  },
+  "manifestVersion": 4,
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "invertWithNoisePanel",
+      "label": { "default": "Invert with Noise" },
+      "minimumSize": { "width": 240, "height": 300 },
+      "maximumSize": { "width": 400, "height": 800 },
+      "preferredDockSize": { "width": 280, "height": 500 }
+    }
+  ]
+}

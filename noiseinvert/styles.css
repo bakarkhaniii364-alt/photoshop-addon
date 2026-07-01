@@ -1,0 +1,146 @@
+body {
+    padding: 12px;
+    margin: 0;
+    color: var(--uxp-host-text-color, #e0e0e0);
+    background-color: var(--uxp-host-background-color, #2b2b2b);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--uxp-host-border-color, #404040);
+    color: var(--uxp-host-text-color, #ffffff);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.panel-section {
+    background-color: rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+
+.section-title {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    color: #4bacff;
+}
+
+.control-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    gap: 8px;
+}
+
+.control-row:last-child {
+    margin-bottom: 0;
+}
+
+.control-row label {
+    flex: 1;
+    color: var(--uxp-host-text-color, #ccc);
+}
+
+sp-slider {
+    flex: 2;
+    margin: 0;
+}
+
+sp-number-field, sp-textfield {
+    width: 65px;
+    margin: 0;
+}
+
+sp-picker {
+    width: 100%;
+}
+
+sp-button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+sp-button[variant="cta"] {
+    background-color: #1473e6;
+    border-color: #1473e6;
+}
+
+sp-button[variant="cta"]:hover {
+    background-color: #0d59b3;
+    border-color: #0d59b3;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--uxp-host-border-color, #404040);
+    margin: 16px 0;
+}
+
+/* Status message area */
+#status-message {
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    margin-top: 12px;
+    display: none;
+    line-height: 1.4;
+}
+
+#status-message.info {
+    background-color: rgba(20, 115, 230, 0.15);
+    border: 1px solid rgba(20, 115, 230, 0.3);
+    color: #4bacff;
+    display: block;
+}
+
+#status-message.error {
+    background-color: rgba(230, 20, 20, 0.15);
+    border: 1px solid rgba(230, 20, 20, 0.3);
+    color: #ff5c5c;
+    display: block;
+}
+
+#status-message.success {
+    background-color: rgba(46, 204, 113, 0.15);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+    color: #2ecc71;
+    display: block;
+}
+
+/* Secondary controls (hidden before conversion) */
+.management-area {
+    display: none;
+    margin-top: 16px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.management-area.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.info-text {
+    font-size: 10px;
+    color: #999;
+    font-style: italic;
+    margin-top: 8px;
+    line-height: 1.3;
+}
